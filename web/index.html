@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b36">
+  <title>İstanbul Konut Fiyat Tahmini</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/form.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="brand"><a href="/" aria-label="Ana sayfa">İstanbul Konut</a></div>
+      <h1>İstanbul konut<br>fiyat tahmini</h1>
+      <p>Konum ve konut bilgilerini girerek tahmini ilan fiyatını öğren.</p>
+    </div>
+  </header>
+  <main class="shell layout">
+    <form id="prediction-form" class="card">
+      <div class="card-header">
+        <h2>Konut bilgileri</h2>
+        <button id="example" class="secondary" type="button">Örnek doldur</button>
+      </div>
+      <fieldset>
+        <legend>Konum</legend>
+        <div class="fields">
+          <label>İlçe <select name="district" required><option value="">İlçe seç</option></select></label>
+          <label>Mahalle <input name="neighborhood" list="neighborhoods" autocomplete="off" placeholder="Örn. Kozyatağı" required>
+            <datalist id="neighborhoods"></datalist>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Alan ve oda sayısı</legend>
+        <div class="fields">
+          <label>Brüt alan (m²) <input name="gross_sqm" type="number" min="0.01" step="any" placeholder="120" required></label>
+          <label>Net alan (m²) <input name="net_sqm" type="number" min="0.01" step="any" placeholder="98" required></label>
+          <label>Oda sayısı <input name="rooms" type="number" min="1" step="1" placeholder="3" required></label>
+          <label>Salon sayısı <input name="halls" type="number" min="0" step="1" placeholder="1" required></label>
+          <label>Bina yaşı <input name="building_age" type="number" min="0" step="1" placeholder="12" required></label>
+          <label>Banyo sayısı <span class="optional">İsteğe bağlı</span><input name="bathroom_count" type="number" min="1" step="1" placeholder="2"></label>
+        </div>
+      </fieldset>
+      <details>
+        <summary>Kat, cephe ve diğer özellikler</summary>
+        <div class="fields extras">
+          <label>Bulunduğu kat <input name="floor" type="number" step="1" placeholder="3"></label>
+          <label>Toplam kat sayısı <input name="total_floors" type="number" min="1" step="1" placeholder="5"></label>
+          <label>Kat türü <select name="floor_category"><option value="">Belirtilmedi</option><option value="Ground Floor">Zemin kat</option><option value="Top Floor">Son kat</option></select></label>
+          <label>Isınma türü <select name="heating_type"><option value="">Belirtilmedi</option></select></label>
+          <label>Kullanım durumu <select name="usage_status"><option value="">Belirtilmedi</option></select></label>
+          <label>Tapu durumu <select name="deed_status"><option value="">Belirtilmedi</option></select></label>
+        </div>
+        <fieldset class="extras" aria-describedby="orientation-hint">
+          <legend>Cephe</legend>
+          <p class="field-hint" id="orientation-hint">En fazla iki komşu yön seçebilirsin. Bilmiyorsan boş bırak.</p>
+          <div class="checks">
+            <label><input type="checkbox" name="orientation" value="North"> Kuzey</label>
+            <label><input type="checkbox" name="orientation" value="South"> Güney</label>
+            <label><input type="checkbox" name="orientation" value="East"> Doğu</label>
+            <label><input type="checkbox" name="orientation" value="West"> Batı</label>
+          </div>
+        </fieldset>
+        <div class="checks extras">
+          <label><input type="checkbox" name="furnished"> Eşyalı</label>
+          <label><input type="checkbox" name="is_in_complex"> Site içinde</label>
+          <label><input type="checkbox" name="credit_eligible"> Krediye uygun</label>
+          <label><input type="checkbox" name="exchange"> Takasa uygun</label>
+        </div>
+      </details>
+      <button class="primary" type="submit">Fiyatı Tahmin Et</button>
+      <p id="form-error" class="error" role="alert" hidden></p>
+    </form>
+    <aside class="result" aria-labelledby="result-title">
+      <h2 id="result-title">Tahmini ilan fiyatı</h2>
+      <div role="status" aria-live="polite">
+        <p id="result-placeholder">Konut bilgilerini doldurduğunda tahmin burada görünecek.</p>
+        <p id="price" class="price" hidden></p>
+        <p id="saved" class="saved" hidden>Tahmin kaydedildi.</p>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

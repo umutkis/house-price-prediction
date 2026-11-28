@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!api.py
+!requirements-api.txt
+!web/
+!web/**
+!models/
+!models/ann_100_50_cepheli/
+!models/ann_100_50_cepheli/**

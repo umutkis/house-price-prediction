@@ -1,0 +1,6 @@
+fastapi==0.162.5
+numpy==2.2.6
+psycopg[binary]==3.2.10
+pydantic==2.14.4
+tensorflow==2.21.0
+uvicorn==0.54.0

@@ -167,7 +167,13 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="İstanbul Konut Fiyat Tahmini", lifespan=lifespan)
+app = FastAPI(
+    title="İstanbul Konut Fiyat Tahmini",
+    lifespan=lifespan,
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None,
+)
 app.mount("/assets", StaticFiles(directory=WEB_DIR), name="assets")
 
 

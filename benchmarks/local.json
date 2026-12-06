@@ -1,0 +1,215 @@
+{
+  "started_at_utc": "2026-11-28T17:03:08.737701+00:00",
+  "client_platform": "macOS-26.5-arm64-arm-64bit",
+  "scenarios": [
+    {
+      "concurrency": 1,
+      "duration_seconds": 6.0,
+      "successful_requests": 934,
+      "failed_requests": 0,
+      "successful_requests_per_second": 155.54,
+      "median_ms": 5.83,
+      "p95_ms": 8.47,
+      "resource_samples": [
+        {
+          "utc": "2026-11-28T17:03:09.786530+00:00",
+          "app": {
+            "cpu_percent": 61.81,
+            "memory": "246.7MiB"
+          },
+          "db": {
+            "cpu_percent": 38.54,
+            "memory": "23.77MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:11.792454+00:00",
+          "app": {
+            "cpu_percent": 78.5,
+            "memory": "247.3MiB"
+          },
+          "db": {
+            "cpu_percent": 41.59,
+            "memory": "23.22MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:13.801707+00:00",
+          "app": {
+            "cpu_percent": 59.04,
+            "memory": "247.6MiB"
+          },
+          "db": {
+            "cpu_percent": 39.24,
+            "memory": "23.59MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:15.827414+00:00",
+          "app": {
+            "cpu_percent": 0.42,
+            "memory": "246.9MiB"
+          },
+          "db": {
+            "cpu_percent": 0.08,
+            "memory": "22.04MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "duration_seconds": 6.01,
+      "successful_requests": 1809,
+      "failed_requests": 0,
+      "successful_requests_per_second": 301.13,
+      "median_ms": 12.88,
+      "p95_ms": 17.03,
+      "resource_samples": [
+        {
+          "utc": "2026-11-28T17:03:17.829604+00:00",
+          "app": {
+            "cpu_percent": 190.29,
+            "memory": "248.2MiB"
+          },
+          "db": {
+            "cpu_percent": 84.39,
+            "memory": "26.5MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:19.835350+00:00",
+          "app": {
+            "cpu_percent": 193.05,
+            "memory": "248.4MiB"
+          },
+          "db": {
+            "cpu_percent": 85.43,
+            "memory": "27.29MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:21.841023+00:00",
+          "app": {
+            "cpu_percent": 206.93,
+            "memory": "248.7MiB"
+          },
+          "db": {
+            "cpu_percent": 82.37,
+            "memory": "30.24MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 8,
+      "duration_seconds": 6.02,
+      "successful_requests": 1811,
+      "failed_requests": 0,
+      "successful_requests_per_second": 301.06,
+      "median_ms": 26.13,
+      "p95_ms": 34.81,
+      "resource_samples": [
+        {
+          "utc": "2026-11-28T17:03:23.847118+00:00",
+          "app": {
+            "cpu_percent": 220.91,
+            "memory": "250.4MiB"
+          },
+          "db": {
+            "cpu_percent": 91.8,
+            "memory": "26.97MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:25.853699+00:00",
+          "app": {
+            "cpu_percent": 216.42,
+            "memory": "250.1MiB"
+          },
+          "db": {
+            "cpu_percent": 89.57,
+            "memory": "31.03MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:27.860389+00:00",
+          "app": {
+            "cpu_percent": 223.14,
+            "memory": "250.8MiB"
+          },
+          "db": {
+            "cpu_percent": 88.4,
+            "memory": "30.47MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:29.883737+00:00",
+          "app": {
+            "cpu_percent": 0.72,
+            "memory": "250.4MiB"
+          },
+          "db": {
+            "cpu_percent": 1.9,
+            "memory": "25.14MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 16,
+      "duration_seconds": 6.03,
+      "successful_requests": 1702,
+      "failed_requests": 0,
+      "successful_requests_per_second": 282.17,
+      "median_ms": 54.75,
+      "p95_ms": 75.47,
+      "resource_samples": [
+        {
+          "utc": "2026-11-28T17:03:31.881980+00:00",
+          "app": {
+            "cpu_percent": 205.31,
+            "memory": "253.2MiB"
+          },
+          "db": {
+            "cpu_percent": 85.25,
+            "memory": "30.63MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:33.888241+00:00",
+          "app": {
+            "cpu_percent": 206.89,
+            "memory": "254.2MiB"
+          },
+          "db": {
+            "cpu_percent": 85.38,
+            "memory": "31.11MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:35.895157+00:00",
+          "app": {
+            "cpu_percent": 200.36,
+            "memory": "254.3MiB"
+          },
+          "db": {
+            "cpu_percent": 84.0,
+            "memory": "35.52MiB"
+          }
+        },
+        {
+          "utc": "2026-11-28T17:03:37.928834+00:00",
+          "app": {
+            "cpu_percent": 18.11,
+            "memory": "254.6MiB"
+          },
+          "db": {
+            "cpu_percent": 0.52,
+            "memory": "26.09MiB"
+          }
+        }
+      ]
+    }
+  ]
+}

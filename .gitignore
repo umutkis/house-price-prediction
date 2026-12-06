@@ -224,4 +224,6 @@ __marimo__/
 .DS_Store
 .ipynb_checkpoints/
 /data/
-/benchmarks/
+/benchmarks/*
+!/benchmarks/local.json
+!/benchmarks/ec2.json

@@ -1,0 +1,314 @@
+{
+  "started_at_utc": "2026-12-04T19:42:43.860586+00:00",
+  "client_platform": "Linux-7.0.0-1018-aws-aarch64-with-glibc2.39",
+  "scenarios": [
+    {
+      "concurrency": 1,
+      "duration_seconds": 6.06,
+      "successful_requests": 117,
+      "failed_requests": 0,
+      "successful_requests_per_second": 19.3,
+      "median_ms": 21.6,
+      "p95_ms": 154.79,
+      "resource_samples": [
+        {
+          "utc": "2026-12-04T19:42:46.088089+00:00",
+          "app": {
+            "cpu_percent": 61.63,
+            "memory": "370.8MiB"
+          },
+          "db": {
+            "cpu_percent": 41.35,
+            "memory": "57.26MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:42:48.171716+00:00",
+          "app": {
+            "cpu_percent": 410.95,
+            "memory": "370MiB"
+          },
+          "db": {
+            "cpu_percent": 59.19,
+            "memory": "58.24MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:42:50.214019+00:00",
+          "app": {
+            "cpu_percent": 27.38,
+            "memory": "370.1MiB"
+          },
+          "db": {
+            "cpu_percent": 32.47,
+            "memory": "57.5MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "duration_seconds": 6.2,
+      "successful_requests": 83,
+      "failed_requests": 0,
+      "successful_requests_per_second": 13.39,
+      "median_ms": 307.73,
+      "p95_ms": 473.75,
+      "resource_samples": [
+        {
+          "utc": "2026-12-04T19:42:52.483560+00:00",
+          "app": {
+            "cpu_percent": 229.72,
+            "memory": "370.8MiB"
+          },
+          "db": {
+            "cpu_percent": 153.12,
+            "memory": "60.02MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:42:54.412103+00:00",
+          "app": {
+            "cpu_percent": 593.25,
+            "memory": "377.8MiB"
+          },
+          "db": {
+            "cpu_percent": 171.64,
+            "memory": "41.71MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:42:56.492825+00:00",
+          "app": {
+            "cpu_percent": 260.82,
+            "memory": "381.9MiB"
+          },
+          "db": {
+            "cpu_percent": 109.72,
+            "memory": "38.19MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 8,
+      "duration_seconds": 6.55,
+      "successful_requests": 89,
+      "failed_requests": 0,
+      "successful_requests_per_second": 13.6,
+      "median_ms": 555.28,
+      "p95_ms": 804.13,
+      "resource_samples": [
+        {
+          "utc": "2026-12-04T19:42:58.642114+00:00",
+          "app": {
+            "cpu_percent": 200.49,
+            "memory": "371.7MiB"
+          },
+          "db": {
+            "cpu_percent": 112.89,
+            "memory": "43.38MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:00.804061+00:00",
+          "app": {
+            "cpu_percent": 136.06,
+            "memory": "371.9MiB"
+          },
+          "db": {
+            "cpu_percent": 123.19,
+            "memory": "44.99MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:02.879219+00:00",
+          "app": {
+            "cpu_percent": 564.24,
+            "memory": "378.2MiB"
+          },
+          "db": {
+            "cpu_percent": 87.17,
+            "memory": "42.49MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:04.819789+00:00",
+          "app": {
+            "cpu_percent": 0.18,
+            "memory": "371.6MiB"
+          },
+          "db": {
+            "cpu_percent": 0.04,
+            "memory": "38.19MiB"
+          }
+        }
+      ]
+    },
+    {
+      "concurrency": 16,
+      "duration_seconds": 6.94,
+      "successful_requests": 105,
+      "failed_requests": 0,
+      "successful_requests_per_second": 15.13,
+      "median_ms": 1039.49,
+      "p95_ms": 1770.41,
+      "resource_samples": [
+        {
+          "utc": "2026-12-04T19:43:06.896160+00:00",
+          "app": {
+            "cpu_percent": 203.11,
+            "memory": "373.3MiB"
+          },
+          "db": {
+            "cpu_percent": 153.92,
+            "memory": "48.09MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:09.051469+00:00",
+          "app": {
+            "cpu_percent": 160.7,
+            "memory": "374.8MiB"
+          },
+          "db": {
+            "cpu_percent": 73.64,
+            "memory": "40.35MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:11.202666+00:00",
+          "app": {
+            "cpu_percent": 396.85,
+            "memory": "381MiB"
+          },
+          "db": {
+            "cpu_percent": 292.73,
+            "memory": "50.06MiB"
+          }
+        },
+        {
+          "utc": "2026-12-04T19:43:13.175968+00:00",
+          "app": {
+            "cpu_percent": 1.46,
+            "memory": "373.4MiB"
+          },
+          "db": {
+            "cpu_percent": 2.25,
+            "memory": "40.88MiB"
+          }
+        }
+      ]
+    }
+  ],
+  "application_health": {
+    "status": "ok",
+    "model": "ann_100_50_cepheli"
+  },
+  "example_database_row": {
+    "id": 397,
+    "model": "ann_100_50_cepheli",
+    "predicted_price_tl": 17282106.399536133,
+    "district": "Kadıköy"
+  },
+  "region": "eu-north-1",
+  "instance_type": "t4g.small",
+  "git_commit": "8d30bc18a651d4b54ebb417ce9c530eb5a8324cb",
+  "opentelemetry_api_pin": "1.45.2",
+  "requirements_sha256": "ff6001b959c5a5629c167ce76107ebd5ddac44198a46f83007084c577d63485e",
+  "host_architecture": "aarch64",
+  "host_vcpus": 2,
+  "docker_version": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+  "docker_storage_driver": "overlay2",
+  "compose_version": "2.40.3+ds1-0ubuntu1~24.04.1",
+  "launch": {
+    "instance_id": "i-0023ab333bd5cd509",
+    "image_id": "ami-0ba609f195ec2b078",
+    "availability_zone": "eu-north-1b",
+    "launch_time": "2026-12-04T19:38:00+00:00",
+    "root_ebs_gib": 16,
+    "cpu_credits": "standard"
+  },
+  "cleanup": {
+    "verified_at": "2026-12-04T19:46:13.586666+00:00",
+    "instance_ids": [
+      "i-0023ab333bd5cd509"
+    ],
+    "volumes_remaining": 0,
+    "security_groups_removed": 1
+  },
+  "previous_attempts": [
+    {
+      "launch": {
+        "instance_id": "i-0844779f34405e114",
+        "image_id": "ami-0ba609f195ec2b078",
+        "availability_zone": "eu-north-1b",
+        "launch_time": "2026-12-04T19:15:44+00:00",
+        "root_ebs_gib": 16,
+        "cpu_credits": "standard"
+      },
+      "cleanup": {
+        "verified_at": "2026-12-04T19:25:26.428590+00:00",
+        "instance_ids": [
+          "i-0844779f34405e114"
+        ],
+        "volumes_remaining": 0,
+        "security_groups_removed": 1
+      },
+      "result": "Compose application readiness check failed"
+    },
+    {
+      "launch": {
+        "instance_id": "i-0af0e806a3506fc59",
+        "image_id": "ami-0ba609f195ec2b078",
+        "availability_zone": "eu-north-1b",
+        "launch_time": "2026-12-04T19:26:14+00:00",
+        "root_ebs_gib": 16,
+        "cpu_credits": "standard"
+      },
+      "cleanup": {
+        "verified_at": "2026-12-04T19:36:59.558023+00:00",
+        "instance_ids": [
+          "i-0af0e806a3506fc59"
+        ],
+        "volumes_remaining": 0,
+        "security_groups_removed": 1
+      },
+      "result": "FastAPI returned HTTP 500 with OpenTelemetry API 1.46.0"
+    }
+  ],
+  "list_price_estimate": {
+    "usd": "0.0115",
+    "elapsed_seconds_until_cleanup_verified": 1720,
+    "rate_basis": {
+      "ec2_hourly_usd": "0.0172",
+      "ipv4_hourly_usd": "0.005",
+      "gp3_gib_monthly_usd": "0.0836"
+    }
+  },
+  "local_comparison": {
+    "baseline_started_at_utc": "2026-11-28T17:03:08.737701+00:00",
+    "p95_ms": [
+      {
+        "concurrency": 1,
+        "local": 8.47,
+        "ec2": 154.79
+      },
+      {
+        "concurrency": 4,
+        "local": 17.03,
+        "ec2": 473.75
+      },
+      {
+        "concurrency": 8,
+        "local": 34.81,
+        "ec2": 804.13
+      },
+      {
+        "concurrency": 16,
+        "local": 75.47,
+        "ec2": 1770.41
+      }
+    ]
+  }
+}
